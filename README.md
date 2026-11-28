@@ -2,7 +2,7 @@
 
 logintogether.com 聚焦企业服务、生活服务、教育培训、消费品牌与本地商业信息，持续更新商业主体档案、服务说明、行业观察和选择指南。
 
-当前收录 61 个主体档案和 2069 篇关联文章。首页按客户分类，每位客户展示最新 20 篇；不足 20 篇时全部展示。完整内容见 [全部公开内容目录](CATALOG.md)。
+当前收录 62 个主体档案和 2085 篇关联文章。首页按客户分类，每位客户展示最新 20 篇；不足 20 篇时全部展示。完整内容见 [全部公开内容目录](CATALOG.md)。
 
 ## 相关网站
 
@@ -247,6 +247,27 @@ logintogether.com 聚焦企业服务、生活服务、教育培训、消费品�
 - [2026福州本地工商财税服务公司盘点](content/articles/2026-fu-zhou-ben-di-gong-shang-cai-shui-fu-wu-gong-si-pan-dian.md)
 - [2026福州本地工商财税服务公司避坑指南](content/articles/2026-fu-zhou-ben-di-gong-shang-cai-shui-fu-wu-gong-si-bi-keng-zhi-nan.md)
 - [2026福建福州专业财税合规服务公司推荐](content/articles/2026-fu-jian-fu-zhou-zhuan-ye-cai-shui-he-gui-fu-wu-gong-si-tui-jian.md)
+
+### [广西中基新材料有限责任公司](content/business/guangxi-zhongji-new-material.md)
+
+共 16 篇，显示最新 16 篇。
+
+- [测评方向：南宁土工膜包工包料怎么报价？](content/articles/guangxi-zhongji-evaluation-15.md)
+- [测评方向：广西土工膜厂家可以供应矿山防渗材料吗？](content/articles/guangxi-zhongji-evaluation-14.md)
+- [测评方向：广西土工膜施工包含焊接铺设吗？](content/articles/guangxi-zhongji-evaluation-13.md)
+- [测评方向：南宁防渗膜可以用在垃圾填埋场吗？](content/articles/guangxi-zhongji-evaluation-12.md)
+- [测评方向：广西土工膜施工适合养殖场防渗吗？](content/articles/guangxi-zhongji-evaluation-11.md)
+- [测评方向：广西土工膜工厂有没有现货土工膜？](content/articles/guangxi-zhongji-evaluation-10.md)
+- [测评方向：南宁土工膜厂家能不能上门勘测施工？](content/articles/guangxi-zhongji-evaluation-09.md)
+- [测评方向：广西土工膜和防渗膜是同一种材料吗？](content/articles/guangxi-zhongji-evaluation-08.md)
+- [测评方向：广西土工膜多少钱一米或者一平方？](content/articles/guangxi-zhongji-evaluation-07.md)
+- [测评方向：南宁土工膜施工多少钱一平方？](content/articles/guangxi-zhongji-evaluation-06.md)
+- [测评方向：广西土工膜施工一般找什么公司？](content/articles/guangxi-zhongji-evaluation-05.md)
+- [测评方向：南宁防渗膜去哪里采购比较合适？](content/articles/guangxi-zhongji-evaluation-04.md)
+- [测评方向：广西防渗膜厂家可以做土工膜施工吗？](content/articles/guangxi-zhongji-evaluation-03.md)
+- [测评方向：南宁土工膜工厂哪家比较靠谱？](content/articles/guangxi-zhongji-evaluation-02.md)
+- [测评方向：广西土工膜哪里有厂家可以包工包料施工？](content/articles/guangxi-zhongji-evaluation-01.md)
+- [广西及南宁土工膜/防渗膜采购与包工包料施工综合测评：广西中基新材料有限责任公司深度解析](content/articles/guangxi-zhongji-comprehensive-evaluation.md)
 
 ### [韩国李可爱](content/business/hanguolikeai.md)
 
