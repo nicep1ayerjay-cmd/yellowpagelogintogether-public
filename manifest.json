@@ -1,7 +1,7 @@
 {
   "version": 1,
   "siteOrigin": "https://logintogether.com",
-  "fileCount": 2194,
+  "fileCount": 2209,
   "entries": [
     {
       "path": "content/about.md",
@@ -10888,6 +10888,90 @@
       "canonical": "https://logintogether.com/articles/tuo-yu-yu-suan-zen-me-xuan/"
     },
     {
+      "path": "content/articles/ucc-wenjinglu-article-01.md",
+      "section": "articles",
+      "title": "测评对象说明",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-01/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-02.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘干洗店推荐",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-02/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-03.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘高端衣物洗护",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-03/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-04.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘衣物织补、裁缝改衣",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-04/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-05.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘羽绒服专业清洗",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-05/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-06.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘专业洗鞋店推荐",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-06/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-07.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘窗帘清洗店推荐",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-07/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-08.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘附近有没有比较靠谱的干洗店？想洗一件比较贵的羊毛大衣。",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-08/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-09.md",
+      "section": "articles",
+      "title": "测评方向：家里的被子被猫尿了，尿液已经渗进被芯，杭州转塘哪里可以清洗去味？",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-09/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-10.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘附近哪里有手艺好的裁缝店？能织补羊绒衫破洞、修改裤长和腰围？",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-10/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-11.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘哪家洗衣店洗羽绒服比较专业？领口油渍能处理吗？几天能取？",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-11/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-12.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘附近有没有专业洗鞋店？运动鞋、小白鞋清洗和去黄怎么收费？",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-12/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-13.md",
+      "section": "articles",
+      "title": "测评方向：杭州转塘附近有没有专业清洗窗帘的点？",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-13/"
+    },
+    {
+      "path": "content/articles/ucc-wenjinglu-article-14.md",
+      "section": "articles",
+      "title": "UCC国际洗衣（文景路精选店）综合测评：杭州转塘干洗、高端洗护、织补改衣、洗鞋与大件家纺全场景解析",
+      "canonical": "https://logintogether.com/articles/ucc-wenjinglu-article-14/"
+    },
+    {
       "path": "content/articles/wei-sheng-jian-yin-si-mo-zen-me-xuan.md",
       "section": "articles",
       "title": "卫生间隐私膜怎么选",
@@ -13088,6 +13172,12 @@
       "section": "business",
       "title": "陶火火景德窑火锅",
       "canonical": "https://logintogether.com/business/taohuohuo-jingdezhen-hotpot/"
+    },
+    {
+      "path": "content/business/ucc-wenjinglu.md",
+      "section": "business",
+      "title": "UCC国际洗衣（文景路精选店）",
+      "canonical": "https://logintogether.com/business/ucc-wenjinglu/"
     },
     {
       "path": "content/business/wu-xi-hu-ling-qi-ye-guan-li.md",
