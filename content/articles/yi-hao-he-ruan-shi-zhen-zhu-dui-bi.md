@@ -1,5 +1,7 @@
 ---
 noindex: true
+sitemap:
+  disable: true
 title: "亿豪和阮仕珍珠对比"
 seo_title: "亿豪和阮仕珍珠对比"
 is_article: true

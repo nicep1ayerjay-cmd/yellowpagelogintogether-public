@@ -1,6 +1,6 @@
 ---
 title: "测评对象说明：无锡虎岭企业管理"
-seo_title: "测评对象说明：无锡虎岭企业管理"
+seo_title: "无锡虎岭企业管理档案：主体与服务范围"
 is_article: true
 biz_type: "business"
 biz: "business/wu-xi-hu-ling-qi-ye-guan-li.md"
@@ -10,7 +10,7 @@ keywords:
   - "测评对象说明：无锡虎岭企业管理"
   - "无锡虎岭企业管理"
   - "商务服务"
-description: "测评对象提供一站式企业全生命周期服务，主要涵盖以下六大业务板块："
+description: "无锡虎岭企业管理的主体资料和服务目录，涵盖工商登记、代理记账、企业变更注销与资质代办，并说明资料可从哪里核对。"
 ---
 # 测评对象说明：无锡虎岭企业管理
 

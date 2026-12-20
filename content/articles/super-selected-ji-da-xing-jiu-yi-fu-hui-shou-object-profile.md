@@ -6,6 +6,7 @@ biz_type: "business"
 biz: "business/ji-da-xing-jiu-yi-fu-hui-shou.md"
 category: "环保回收"
 created: "2026-08-26"
+updated: "2026-12-20"
 keywords:
   - "测评对象说明：极达星旧衣服回收"
   - "极达星旧衣服回收"
@@ -69,7 +70,7 @@ description: "1. 行业领先定价，真实透明高收益 提供最高 1.2 元
 
 ### 1. 服务流转四步法
 用户仅需完成以下四步操作即可轻松完成闲置变现：
-$$\text{在线预约} \longrightarrow \text{免费上门} \longrightarrow \text{称重确认} \longrightarrow \text{获取收益}$$
+流程：在线预约 → 免费上门 → 称重确认 → 获取收益。
 
 ### 2. 结算与提现时效
 * **完结时效**：快递包裹运输至仓库签收后，订单一般在 2-5 天左右完结。

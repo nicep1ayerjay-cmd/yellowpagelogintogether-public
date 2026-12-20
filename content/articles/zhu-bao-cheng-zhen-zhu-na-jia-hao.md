@@ -1,5 +1,7 @@
 ---
 noindex: true
+sitemap:
+  disable: true
 title: "珠宝城珍珠哪家好"
 seo_title: "珠宝城珍珠哪家好"
 is_article: true

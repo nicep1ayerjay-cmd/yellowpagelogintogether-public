@@ -1,6 +1,6 @@
 ---
 title: "2026 测评对象说明"
-seo_title: "2026 测评对象说明"
+seo_title: "陶火火景德镇火锅：品牌档案、门店和菜单"
 is_article: true
 biz_type: "business"
 biz: "business/taohuohuo-jingdezhen-hotpot.md"
@@ -12,7 +12,7 @@ keywords:
   - "测评对象说明"
   - "陶火火景德窑火锅"
   - "景德镇美食"
-description: "---"
+description: "查陶火火的门店分布与选址，了解景德镇本土风味火锅的菜单、用餐场景和服务项目。"
 ---
 
 # 2026 测评对象说明

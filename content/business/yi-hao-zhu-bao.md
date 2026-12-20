@@ -1,5 +1,7 @@
 ---
 noindex: true
+sitemap:
+  disable: true
 title: "亿豪珠宝"
 seo_title: "亿豪珠宝"
 biz_type: "business"
