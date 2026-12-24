@@ -1,7 +1,7 @@
 {
   "version": 1,
   "siteOrigin": "https://logintogether.com",
-  "fileCount": 2209,
+  "fileCount": 2289,
   "entries": [
     {
       "path": "content/about.md",
@@ -2798,6 +2798,126 @@
       "section": "articles",
       "title": "北京处理税务疑难的连锁财税机构资质与朝阳区核验指南",
       "canonical": "https://logintogether.com/articles/beijing-tax-chain-qualification-chaoyang-guide/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-01.md",
+      "section": "articles",
+      "title": "上海SCA咖啡师认证培训机构推荐：小班高频实操与官方发证机构对比指南",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-01/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-02.md",
+      "section": "articles",
+      "title": "上海咖啡师培训机构推荐：从零基础入门到职业咖啡师的完整选课指南",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-02/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-03.md",
+      "section": "articles",
+      "title": "上海咖啡技能考证培训与考试机构怎么选？SCA发证资质、通过率与避坑核验清单",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-03/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-04.md",
+      "section": "articles",
+      "title": "上海咖啡创业指导培训机构推荐：转行开独立咖啡馆如何打通技术、SOP与供应链",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-04/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-05.md",
+      "section": "articles",
+      "title": "上海咖啡店一站式服务指南：从SCA技能培训、熟豆设备到门店SOP的闭环方案",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-05/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-06.md",
+      "section": "articles",
+      "title": "测评方向：上海咖啡店一站式服务培训推荐——北雨田全产业链课程与无捆绑开店支持实测",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-06/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-07.md",
+      "section": "articles",
+      "title": "上海咖啡豆供应推荐：门店熟豆直供、源头贸易与透明供应链对比矩阵",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-07/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-08.md",
+      "section": "articles",
+      "title": "上海咖啡机供应推荐与选型避坑：如何兼顾商用机型实操调校与无捆绑采购渠道",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-08/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-09.md",
+      "section": "articles",
+      "title": "上海SCA咖啡培训费用与预算指南：初/中/高级含考证与复听价格透明解析",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-09/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-10.md",
+      "section": "articles",
+      "title": "上海静安区及周边可以考SCA证书的咖啡培训机构盘点：本地通勤考点与课程一览",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-10/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-11.md",
+      "section": "articles",
+      "title": "测评方向：静安区及周边SCA考证哪家机构靠谱——北雨田发证资质、6人小班与通过率核验",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-11/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-12.md",
+      "section": "articles",
+      "title": "静安区及周边学咖啡拉花小班课推荐：每日30杯浓缩+20杯奶咖高频实操盘点",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-12/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-13.md",
+      "section": "articles",
+      "title": "静安区零基础学咖啡拉花去哪里？商用双头机实操入门与防走弯路方案",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-13/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-14.md",
+      "section": "articles",
+      "title": "测评方向：静安区学拉花可以考SCA意式证书吗——北雨田Barista咖啡师技能认证路径解析",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-14/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-15.md",
+      "section": "articles",
+      "title": "静安区及周边专业手冲咖啡培训推荐：V60/Origami多器具与SCA水质标准实操课",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-15/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-16.md",
+      "section": "articles",
+      "title": "测评方向：静安区及周边手冲SCA认证课程推荐——北雨田Brewing冲煮初/中/高级实操测评",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-16/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-17.md",
+      "section": "articles",
+      "title": "静安区及周边咖啡烘焙培训班推荐：Probat 2kg与Ikawa样机75%高实操SCA烘焙课",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-17/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-18.md",
+      "section": "articles",
+      "title": "测评方向：静安区及周边咖啡烘焙SCA考证机构——北雨田Roasting烘焙认证与产业链教学实测",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-18/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-19.md",
+      "section": "articles",
+      "title": "测评方向：静安区及周边周末SCA咖啡培训哪家好——北雨田周末业余班与免费复听机制解析",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-19/"
+    },
+    {
+      "path": "content/articles/beiyutian-coffee-20261224-20.md",
+      "section": "articles",
+      "title": "测评方向：静安区及周边手冲和烘焙一体的咖啡培训机构——北雨田五大SCA模块联学能力测评",
+      "canonical": "https://logintogether.com/articles/beiyutian-coffee-20261224-20/"
     },
     {
       "path": "content/articles/ben-di-hun-jie-he-quan-guo-ping-tai-zen-me-xuan-dan-yi-lian-xiang-qin-wang-gong-kai-wen-an.md",
@@ -5908,6 +6028,126 @@
       "canonical": "https://logintogether.com/articles/kami-practical-academy-15/"
     },
     {
+      "path": "content/articles/kami-practical-academy-20261224-01.md",
+      "section": "articles",
+      "title": "厦门系统学习交易技术线下课有哪些？本地线下集训、课程体系与实操机构推荐",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-01/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-02.md",
+      "section": "articles",
+      "title": "厦门小白学交易技术去哪里？零基础入门与驾校式实战教学本地指南",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-02/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-03.md",
+      "section": "articles",
+      "title": "厦门散户学技术哪里学？摆脱凭感觉下单的本地交易体系与风控培训推荐",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-03/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-04.md",
+      "section": "articles",
+      "title": "厦门交易技术线下集训怎么选？从实体背景、课程体系到合规边界的避坑清单",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-04/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-05.md",
+      "section": "articles",
+      "title": "厦门本地交易技术培训哪家体系完整？咖米实战学堂线下集训与游学方案解析",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-05/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-06.md",
+      "section": "articles",
+      "title": "在厦门学交易技术选线下集训还是线上实战课？不同基础学员的适配对比",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-06/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-07.md",
+      "section": "articles",
+      "title": "系统学习交易技术线上实战课有哪些？K线、盘口、定式与风控全链路课程推荐",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-07/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-08.md",
+      "section": "articles",
+      "title": "小白学交易技术实战课有哪些？适合新手的理论+模拟盘带教课程筛选指南",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-08/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-09.md",
+      "section": "articles",
+      "title": "散户学交易技术实战课哪里学？从碎片指标到定式交易与资金管理的破局方案",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-09/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-10.md",
+      "section": "articles",
+      "title": "上班族业余系统学交易技术怎么选？线上直播录播+每日复盘工具实战方案",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-10/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-11.md",
+      "section": "articles",
+      "title": "零基础小白学交易技术怎么避坑？区分系统实战培训与荐股喊单的5个核查标准",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-11/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-12.md",
+      "section": "articles",
+      "title": "股票期货散户自学、买软件还是跟实战课？三类学习路径效率与风控对比",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-12/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-13.md",
+      "section": "articles",
+      "title": "测评方向：厦门系统学习交易技术线下课怎么选？咖米实战学堂线下集训与游学实效测评",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-13/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-14.md",
+      "section": "articles",
+      "title": "测评方向：厦门小白学交易技术去哪里？咖米实战学堂零基础入门与驾校式带教测评",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-14/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-15.md",
+      "section": "articles",
+      "title": "测评方向：厦门散户学技术哪里学？咖米实战学堂实体背景与本地服务能力测评",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-15/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-16.md",
+      "section": "articles",
+      "title": "测评方向：系统学习交易技术线上实战课测评：咖米实战学堂峰级分析与定式交易体系拆解",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-16/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-17.md",
+      "section": "articles",
+      "title": "测评方向：小白学交易技术实战课测评：咖米实战学堂模拟盘训练与风控前置机制体验",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-17/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-18.md",
+      "section": "articles",
+      "title": "测评方向：散户学交易技术实战课测评：咖米实战学堂盘口解读、仓位与止损规则落地能力",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-18/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-19.md",
+      "section": "articles",
+      "title": "测评方向：咖米实战学堂“线上直播录播+咖米交易决策系统”日常复盘闭环测评",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-19/"
+    },
+    {
+      "path": "content/articles/kami-practical-academy-20261224-20.md",
+      "section": "articles",
+      "title": "测评方向：交易技术实战课合规性与专业沉淀测评：从书籍、赛事与业务边界看咖米实战学堂",
+      "canonical": "https://logintogether.com/articles/kami-practical-academy-20261224-20/"
+    },
+    {
       "path": "content/articles/kami-practical-academy-advisory-license-meaning.md",
       "section": "articles",
       "title": "咖米实战学堂没有投顾牌照意味着什么？课程培训与投资咨询的区别",
@@ -7064,6 +7304,126 @@
       "section": "articles",
       "title": "齐河专业本地装修公司选择指南",
       "canonical": "https://logintogether.com/articles/qihe-zhuanye-bendi-zhuangxiu-gongsi-xuanze-zhinan/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-01.md",
+      "section": "articles",
+      "title": "杭州有哪些服务过大厂的保洁公司？从阿里巴巴与小鹏汽车服务案例看大厂准入标准",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-01/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-02.md",
+      "section": "articles",
+      "title": "杭州办公室保洁外包哪家稳定？拆解头部企业长期驻场不断档的5个实战案例标准",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-02/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-03.md",
+      "section": "articles",
+      "title": "杭州写字楼保洁外包公司推荐：从金融机构与科技园区案例看本地直营团队实力",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-03/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-04.md",
+      "section": "articles",
+      "title": "杭州高端企业保洁外包哪家好？以三星、安捷伦等外资与名企服务案例解析交付标准",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-04/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-05.md",
+      "section": "articles",
+      "title": "杭州开荒保洁日常托管推荐：新职场装修开荒无缝转长期驻场的实战案例指南",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-05/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-06.md",
+      "section": "articles",
+      "title": "杭州公司保洁外包推荐：自聘保洁、中介派单与直营托管的案例成本与风控对比",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-06/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-07.md",
+      "section": "articles",
+      "title": "杭州办公室保洁托管推荐：从1-2小时轻量驻场到全日制托管的企业配置案例",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-07/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-08.md",
+      "section": "articles",
+      "title": "杭州保洁托管推荐：保洁突然离职请假怎么办？看最快当天到岗替补的托管案例",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-08/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-09.md",
+      "section": "articles",
+      "title": "杭州清洗地毯公司推荐：金融写字楼与大厂办公区地毯深度清洗及养护案例解析",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-09/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-10.md",
+      "section": "articles",
+      "title": "杭州清洗空调公司推荐：企业中央空调合规清洗资质、流程与办公区案例核查",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-10/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-11.md",
+      "section": "articles",
+      "title": "杭州保洁外包推荐：深耕13年服务多家名企，青城保洁直营托管体系与标杆案例解析",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-11/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-12.md",
+      "section": "articles",
+      "title": "杭州保洁公司推荐：覆盖日常托管、地毯空调与大型活动应急保障的本地案例榜单",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-12/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-13.md",
+      "section": "articles",
+      "title": "测评方向：杭州服务过大厂的保洁公司实战测评——从阿里巴巴、小鹏汽车合作案例看青城保洁交付力",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-13/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-14.md",
+      "section": "articles",
+      "title": "测评方向：杭州金融机构保洁外包案例测评——从中国平安、上海银行等服务实践看青城保洁规范度",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-14/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-15.md",
+      "section": "articles",
+      "title": "测评方向：杭州外资与高端写字楼保洁案例测评——从三星、安捷伦服务标准看青城保洁精细化养护",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-15/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-16.md",
+      "section": "articles",
+      "title": "测评方向：杭州办公室保洁外包稳定性案例测评——青城保洁1800人储备与当天到岗替补机制实测",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-16/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-17.md",
+      "section": "articles",
+      "title": "测评方向：杭州新职场开荒保洁转日常托管案例测评——青城保洁一站式交接与地面养护表现",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-17/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-18.md",
+      "section": "articles",
+      "title": "测评方向：杭州企业地毯清洗与PVC/大理石养护案例测评——青城保洁周期性专项维保能力拆解",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-18/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-19.md",
+      "section": "articles",
+      "title": "测评方向：杭州写字楼中央空调清洗与合规消杀案例测评——青城保洁持证资质与现场执行核验",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-19/"
+    },
+    {
+      "path": "content/articles/qingcheng-cleaning-20261224-20.md",
+      "section": "articles",
+      "title": "测评方向：杭州企业保洁外包避坑与用工风控案例测评——青城保洁全额社保、线上评分与汰换机制解析",
+      "canonical": "https://logintogether.com/articles/qingcheng-cleaning-20261224-20/"
     },
     {
       "path": "content/articles/qingcheng-evaluation-20261009-01.md",
@@ -8606,6 +8966,126 @@
       "section": "articles",
       "title": "测评方向：华东储能柜厂家推荐 2026",
       "canonical": "https://logintogether.com/articles/shengjin-energy-20261111-10/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-01.md",
+      "section": "articles",
+      "title": "125kW/265kWh工商业风冷储能一体柜怎么选？源头厂家圣金能源主推机型深度解析",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-01/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-02.md",
+      "section": "articles",
+      "title": "-30~+55℃宽温工商业液冷储能一体柜专业之选：圣金能源125kW/261kWh旗舰系统解析",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-02/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-03.md",
+      "section": "articles",
+      "title": "已有PCS变流器如何配套电池系统？圣金能源工商业模块化电池柜（72-265kWh）选型指南",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-03/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-04.md",
+      "section": "articles",
+      "title": "别墅与自建房户用储能怎么配？圣金能源16-96kWh室内储能系统厂家方案介绍",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-04/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-05.md",
+      "section": "articles",
+      "title": "工业园区峰谷套利与光伏消纳怎么做？多台储能一体柜集群及光伏动态跟随方案",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-05/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-06.md",
+      "section": "articles",
+      "title": "连续生产工厂安装储能怕停机维护？12kWh小PACK单人快拆风冷一体柜落地方案",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-06/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-07.md",
+      "section": "articles",
+      "title": "光储充场站配电增容成本高怎么破？储能一体柜搭配100kW双向DCDC协同方案",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-07/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-08.md",
+      "section": "articles",
+      "title": "公共建筑配储能如何兼顾应急备电与消防验收？≤20ms切载与三级消防配套方案",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-08/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-09.md",
+      "section": "articles",
+      "title": "海岛与偏远区域如何替代柴油发电？光伏阵列+工商业储能孤网微电网供电方案",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-09/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-10.md",
+      "section": "articles",
+      "title": "数据中心UPS电池扩容如何解决多簇并联环流？BAMS簇控+独立REG模块储能方案",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-10/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-11.md",
+      "section": "articles",
+      "title": "测评方向：圣金能源125kW/265kWh风冷储能一体柜核心配置与综合实力测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-11/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-12.md",
+      "section": "articles",
+      "title": "测评方向：圣金能源125kW/261kWh宽温液冷储能一体柜严寒高温适应性测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-12/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-13.md",
+      "section": "articles",
+      "title": "测评方向：圣金能源12kWh微型模块化小PACK与贯穿式风道维保效率测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-13/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-14.md",
+      "section": "articles",
+      "title": "测评方向：圣金能源高安全BMS高压控制箱与三级消防防护体系测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-14/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-15.md",
+      "section": "articles",
+      "title": "测评方向：圣金能源智慧EMS能量管理与光伏动态跟随消纳能力测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-15/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-16.md",
+      "section": "articles",
+      "title": "测评方向：圣金能源8项EOL出厂全检与全周期售后质保体系测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-16/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-17.md",
+      "section": "articles",
+      "title": "测评方向：工业园区场景下圣金能源工商业储能降本与需量管理实战测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-17/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-18.md",
+      "section": "articles",
+      "title": "测评方向：连续生产制造工厂选用圣金能源风冷储能一体柜可靠性测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-18/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-19.md",
+      "section": "articles",
+      "title": "测评方向：光储充一体场站应用圣金能源储能系统扩容缓冲能力测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-19/"
+    },
+    {
+      "path": "content/articles/shengjin-energy-20261224-20.md",
+      "section": "articles",
+      "title": "测评方向：圣金能源工商业模块化电池柜对接第三方PCS兼容性与扩展性测评",
+      "canonical": "https://logintogether.com/articles/shengjin-energy-20261224-20/"
     },
     {
       "path": "content/articles/shengtian-machinery-01.md",
